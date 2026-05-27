@@ -1,0 +1,87 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light;
+  --sky-1: #a7d6f8;
+  --sky-2: #cfe9fb;
+  --ground: #2b6a3a;
+  --hud-bg: rgba(17, 27, 33, 0.7);
+  --hud-border: rgba(255, 255, 255, 0.18);
+  --hud-text: #f4fbff;
+  --hud-muted: rgba(244, 251, 255, 0.7);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, var(--sky-2), var(--sky-1));
+  color: #102027;
+  overflow: hidden;
+}
+
+.app {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.stage {
+  position: absolute;
+  inset: 0;
+}
+
+canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hud {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--hud-bg);
+  border: 1px solid var(--hud-border);
+  backdrop-filter: blur(10px);
+  color: var(--hud-text);
+  z-index: 5;
+  box-shadow: 0 12px 30px rgba(12, 28, 40, 0.25);
+}
+
+.title {
+  font-family: "Fraunces", serif;
+  font-size: 18px;
+  letter-spacing: 0.4px;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--hud-muted);
+}
+
+@media (max-width: 720px) {
+  .hud {
+    top: 14px;
+    left: 14px;
+    padding: 12px 14px;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+}
