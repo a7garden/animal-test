@@ -456,8 +456,8 @@ const Herd = ({ cowScene, horseScene, cowAnimations, horseAnimations }: HerdProp
 };
 
 const Scene = () => {
-  const cow = useGLTF("/models/Cow.glb");
-  const horse = useGLTF("/models/Horse.glb");
+  const cow = useGLTF("models/Cow.glb");
+  const horse = useGLTF("models/Horse.glb");
 
   return (
     <Canvas
@@ -515,7 +515,7 @@ const App = () => {
   );
 };
 
-useGLTF.preload("/models/Cow.glb");
-useGLTF.preload("/models/Horse.glb");
+useGLTF.preload("models/Cow.glb");
+useGLTF.preload("models/Horse.glb");
 
 export default App;
